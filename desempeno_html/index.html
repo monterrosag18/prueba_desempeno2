@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="es">
+  <head>
+  
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>document</title>
+    <!-- Uso Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--cabecera / navbar  -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <!-- logo -->
+        <a href="#" class="brand" aria-label="Ir al inicio">
+          <img src="/image/Icon.png" alt="Logo Nexcent" class="brand__logo" />
+          <span class="brand__name">Nexcent</span>
+        </a>
+
+        <!-- Control del menú móvil-->
+        <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-hidden="true" />
+        <label for="nav-toggle" class="nav__burger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </label>
+
+        <!-- Navegación principal -->
+        <nav class="nav" aria-label="Navegación primaria">
+          <ul class="nav__list">
+            <li><a href="#home" class="nav__link is-active">Home</a></li>
+            <li><a href="#feature" class="nav__link">Features</li>
+            <li><a href="#community" class="nav__link">Community</a></li>
+            <li><a href="#blog" class="nav__link">Blog</a></li>
+            <li><a href="#pricing" class="nav__link">Pricing</a></li>
+          </ul>
+          <div class="nav__cta">
+            
+            <a href="#register" class="btn btn--primary">Register</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- hero  -->
+      <section class="section hero" id="hero">
+        <div class="container grid grid--2">
+          <div class="hero__copy">
+            <h1 class="hero__title">
+              Lessons and insights <br>
+              <span class="accent">from 8 years</span>
+            </h1>
+            <p class="hero__subtitle">Where to grow your business as a photographer: site or social media?</p>
+            <a href="#register" class="btn btn--primary">Register</a>
+
+
+            <!-- Indicadores visuales del slider-->
+            <div class="dots" aria-hidden="true">
+              <span class="dot is-active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          <div class="hero__media">
+
+
+            <!--ilustración principal -->
+            <img src="/image/Illustration.png" alt="Ilustración dashboard" class="hero__img" />
+          </div>
+        </div>
+      </section>
+
+      <!--  seccion clients -->
+      <section class="section" id="clients">
+        <div class="container">
+          <h2 class="section__title tac">Our Clients</h2>
+          <p class="section__lead tac">We have been working with some Fortune 500+ clients</p>
+          <div class="logo-row">
+
+            <!-- 7 logos  -->
+            <img src="/image/Logo.png" alt="Cliente 1" class="logo-row__logo" />
+            <img src="/image/Logo (1).png" alt="Cliente 2" class="logo-row__logo" />
+            <img src="/image/Logo (2).png" alt="Cliente 3" class="logo-row__logo" />
+            <img src="/image/Logo (3).png" alt="Cliente 4" class="logo-row__logo" />
+            <img src="/image/Logo (4).png" alt="Cliente 5" class="logo-row__logo" />
+            <img src="/image/Logo (5).png" alt="Cliente 6" class="logo-row__logo" />
+            <img src="/image/Logo (6).png" alt="Cliente 7" class="logo-row__logo" />
+          </div>
+        </div>
+      </section>
+
+
+      <!-- section manage and 3 cards  -->
+      <section class="section" id="feature">
+        <div class="container">
+          <h2 class="section__title tac">Manage your entire community<br> in a single system</h2>
+          <p class="section__lead tac">Who is Nexcent suitable for?</p>
+          <div class="grid grid--3 cards">
+
+
+            <!-- Card 1 -->
+            <article class="card card--shadow">
+              <img src="/image/Icon (1).png" alt="Icono Membership" class="card__icon" />
+              <h3 class="card__title">Membership Organisations</h3>
+              <p class="card__text">Our membership management software provides full automation of membership renewals and payments</p>
+            </article>
+
+
+            <!-- Card 2 -->
+            <article class="card card--shadow">
+              <img src="/image/Icon (2).png" alt="Icono National" class="card__icon" />
+              <h3 class="card__title">National Associations</h3>
+              <p class="card__text">Our membership management software provides full automation of membership renewals and payments</p>
+            </article>
+
+
+            <!-- Card 3 -->
+            <article class="card card--shadow">
+              <img src="/image/Icon (3).png" alt="Icono Clubs" class="card__icon" />
+              <h3 class="card__title">Clubs And Groups</h3>
+              <p class="card__text">Our membership management software provides full automation of membership renewals and payments</p>
+            </article>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- zone img and h2 and p buttoon  -->
+      <section class="section section--alt" id="product">
+        <div class="container grid grid--2 grid--reverse">
+          <div class="feature__media">
+            <img src="/image/rafiki.png" alt="App móvil" class="feature__img" />
+          </div>
+          <div class="feature__copy">
+            <h2 class="section__title">The unseen of spending three years at Pixelgrade</h2>
+            <p class="section__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed diam justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta.</p>
+            <a href="#learn-more" class="btn btn--primary">Learn More</a>
+          </div>
+        </div>
+      </section>
+
+      <!--section metrics -->
+      <section class="section metrics">
+        <div class="container">
+          <div class="grid grid--2 grid--metrics">
+            <div>
+              <h2 class="section__title">Helping a local <span class="accent">business reinvent itself</span></h2>
+              <p class="section__text">We reached here with our hard work and dedication</p>
+            </div>
+
+            <div class="metrics__grid">
+              <div class="metric">
+                <img src="/image/Icon (4).png" alt="Icono Members" class="metric__icon" />
+                <div>
+                  <div class="metric__value">2,245,341</div>
+                  <div class="metric__label">Members</div>
+                </div>
+              </div>
+
+
+              <div class="metric">
+                <img src="/image/Icon (5).png" alt="Icono Clubs" class="metric__icon" />
+                <div>
+                  <div class="metric__value">46,328</div>
+                  <div class="metric__label">Clubs</div>
+                </div>
+              </div>
+
+
+              <div class="metric">
+                <img src="/image/Icon (6).png" alt="Icono Bookings" class="metric__icon" />
+                <div>
+                  <div class="metric__value">828,867</div>
+                  <div class="metric__label">Event Bookings</div>
+                </div>
+              </div>
+
+
+              <div class="metric">
+                <img src="/image/Icon (7).png" alt="Icono Payments" class="metric__icon" />
+                <div>
+                  <div class="metric__value">1,926,436</div>
+                  <div class="metric__label">Payments</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ilustracion siguiente  -->
+      <section class="section section--alt">
+        <div class="container grid grid--2">
+          <div class="feature__media">
+            <img src="/image/pana.png" alt="Checklist" class="feature__img" />
+          </div>
+          <div class="feature__copy">
+            <h2 class="section__title">How to design your site footer like we did</h2>
+            <p class="section__text">Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit magna.</p>
+            <a href="#learn-more-2" class="btn btn--primary">Learn More</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- comentarios-->
+      <section class="section" id="testimonial">
+        <div class="container grid grid--2">
+          <div class="testimonial__media">
+            <img src="/image/image 9.png" alt="Imagen testimonio" class="testimonial__img" />
+          </div>
+          <div class="testimonial__copy">
+            <p class="testimonial__text">
+              Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem, dui vel rutrum risus tincidunt ullamcorper.
+            </p>
+            <h3 class="testimonial__author">Tim Smith</h3>
+            <p class="testimonial__role">British Dragon Boat Racing Association</p>
+            <div class="logo-row logo-row--small">
+              <img src="/image/Logo (7).png" alt="Cliente A" class="logo-row__logo" />
+              <img src="/image/Logo (8).png" alt="Cliente B" class="logo-row__logo" />
+              <img src="/image/Logo (9).png" alt="Cliente C" class="logo-row__logo" />
+              <img src="/image/Logo (10).png" alt="Cliente D" class="logo-row__logo" />
+              <img src="/image/Logo (11).png" alt="Cliente E" class="logo-row__logo" />
+              <a href="#customers" class="link">Meet all customers ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOG 3 and card 3 -->
+      <section class="section" id="blog">
+        <div class="container">
+          <h2 class="section__title tac">Caring is the new marketing</h2>
+          <p class="section__lead tac">The Nexcent blog is the best place to read about the latest membership insights, trends and more.</p>
+          <div class="grid grid--3 blog-cards">
+            <!-- Card blog 1 -->
+            <article class="blog-card">
+              <img src="/image/image 18.png" alt="Blog 1" class="blog-card__img" />
+              <div class="blog-card__overlay">
+                <h3 class="blog-card__title">Creating Streamlined Safeguarding Processes with OneRen</h3>
+                <a href="#" class="link link--accent">Readmore ></a>
+              </div>
+            </article>
+            <!-- Card blog 2 -->
+            <article class="blog-card">
+              <img src="/image/image 19.png" alt="Blog 2" class="blog-card__img" />
+              <div class="blog-card__overlay">
+                <h3 class="blog-card__title">What are your safeguarding responsibilities and how can you manage them?</h3>
+                <a href="#" class="link link--accent">Readmore ></a>
+              </div>
+            </article>
+            <!-- Card blog 3 -->
+            <article class="blog-card">
+              <img src="/image/image 20.png" alt="Blog 3" class="blog-card__img" />
+              <div class="blog-card__overlay">
+                <h3 class="blog-card__title">Revamping the Membership Model with Triathlon Australia</h3>
+                <a href="#" class="link link--accent">Readmore ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!--section button demo  -->
+      <section class="section cta">
+        <div class="container tac">
+          <h2 class="cta__title">Pellentesque suscipit fringilla libero eu.</h2>
+          <a href="#demo" class="btn btn--primary">Get a Demo ></a>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer  -->
+    <footer class="site-footer" id="faq">
+      <div class="container footer__grid">
+
+
+        <!-- Columna 1: Marca y redes -->
+        <div class="footer__col">
+          <a href="#" class="brand brand--footer">
+            <img src="/image/Icon.png" alt="Logo Nexcent" class="brand__logo" />
+            <span class="brand__name">Nexcent</span>
+          </a>
+          <p class="muted">Copyright © 2020 Nexcent ltd. <br> All rights reserved</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><img src="/image/Social Icons.png" alt="Instagram" class="icon" /></a>
+            <a href="#" aria-label="Dribbble"><img src="/image/Social Icons1.png" alt="Dribbble" class="icon" /></a>
+            <a href="#" aria-label="Twitter"><img src="/image/Social Icons2.png" alt="Twitter" class="icon" /></a>
+            <a href="#" aria-label="YouTube"><img src="/image/Social Icons3.png" alt="YouTube" class="icon" /></a>
+          </div>
+        </div>
+
+
+        <!-- Columna 2: Company -->
+        <div class="footer__col">
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Testimonials</a></li>
+          </ul>
+        </div>
+
+
+        <!-- Columna 3: Support -->
+        <div class="footer__col">
+          <h4 class="footer__title">Support</h4>
+          <ul class="footer__links">
+            <li><a href="#">Help center</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Legal</a></li>
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+
+
+        <!-- Columna 4: Newsletter -->
+        <div class="footer__col">
+          <h4 class="footer__title">Stay up to date</h4>
+          <form class="newsletter" action="#" method="get">
+            <label class="sr-only" for="newsletter-email">Your email address</label>
+            <input id="newsletter-email" type="email" placeholder="Your email address" />
+            <button class="newsletter__btn" type="submit" aria-label="Enviar">
+              <img src="/image/send.png" alt="Icono enviar" class="icon" />
+            </button>
+          </form>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
